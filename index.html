@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Work/Break Countdown</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <div class="card" role="application" aria-label="Work break timer">
+        <h1>Work / Break Infinite Timer</h1>
+
+        <div class="controls" aria-hidden="false">
+            <div class="segment" aria-label="Work minutes">
+                <h3>Work</h3>
+                <div class="value" id="w-minutes">25</div>
+                <div class="buttons">
+                    <button id="w-minus" aria-label="Decrease work minutes">−</button>
+                    <button id="w-plus" aria-label="Increase work minutes">+</button>
+                </div>
+            </div>
+
+            <div class="segment" aria-label="Break minutes">
+                <h3>Break</h3>
+                <div class="value" id="b-minutes">5</div>
+                <div class="buttons">
+                    <button id="b-minus" aria-label="Decrease break minutes">−</button>
+                    <button id="b-plus" aria-label="Increase break minutes">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="status" id="timer-state">Ready</div>
+
+        <div class="countdown" role="timer" aria-live="polite">
+            <div class="m" id="countdown-m">25</div>
+            <div class="muted">:</div>
+            <div class="s" id="countdown-s">00</div>
+        </div>
+
+        <footer>
+            <button id="start-stop" class="primary">Start</button>
+            <button id="pause" disabled>Pause</button>
+            <button id="reset">Reset</button>
+        </footer>
+    </div>
+</body>
+
+</html>
